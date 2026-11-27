@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة مبادرة ليلك</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16121e;--card:#211a2e;--tx:#f0e9f8;--gold:#d9b25f;--lilac:#c9a2e8;--mut:#b3a3cc;--ln:#3c3350}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:Tajawal,Tahoma,Arial,sans-serif;min-height:100vh;line-height:1.7}
+.pg{display:none;padding:18px;max-width:720px;margin:auto}.pg.on{display:block}.c{text-align:center}
+h1,h2{font-family:Amiri,serif;color:var(--lilac);margin:.4em 0}
+.btn{font-family:inherit;background:linear-gradient(135deg,#e6c36f,#b8913f);color:#1a1409;border:0;border-radius:24px;padding:11px 26px;font-size:17px;font-weight:700;cursor:pointer;margin:5px;text-decoration:none;display:inline-block}
+.btn.o{background:none;color:var(--lilac);border:1px solid var(--lilac)}.btn.s{padding:6px 16px;font-size:14px}.btn:disabled{opacity:.5}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:14px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.sec{cursor:pointer;text-align:center;padding:10px}.sec img{width:100%;border-radius:10px;display:block}
+.sec .n{color:var(--lilac);font:700 18px Amiri,serif;margin-top:6px}
+input,textarea{width:100%;background:#0f0c08;color:var(--tx);border:1px solid var(--ln);border-radius:10px;padding:10px;font-size:16px;margin:5px 0;font-family:inherit}
+.nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:10px 0}.mut{color:var(--mut);font-size:14px}
+.adm{border:1px dashed var(--lilac)}[hidden]{display:none!important}.logo{width:min(55vw,220px);border-radius:24px}
+.cov{width:100%;border-radius:12px}.it .t{color:var(--lilac);font:700 18px Amiri,serif}.im{width:100%;border-radius:10px}
+:focus-visible{outline:2px solid var(--lilac)}
+.mod{position:fixed;inset:0;background:#000b;display:grid;place-items:center;padding:18px;z-index:9}.mod .card{width:100%;max-width:420px;margin:0}
+</style>
+</head>
+<body>
+<section class="pg on c" id="home"><div style="height:4vh"></div>
+<img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgNjAwIDYwMCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJhMjEzOCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxZSIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2U2YzM2ZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I4OTEzZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjYwMCIgcng9IjkwIiBmaWxsPSJ1cmwoI2cpIi8+CjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMwMCIgcj0iMjAwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ29sZCkiIHN0cm9rZS13aWR0aD0iNiIvPgo8dGV4dCB4PSIzMDAiIHk9IjMzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFtaXJpLHNlcmlmIiBmb250LXNpemU9IjExMCIgZmlsbD0idXJsKCNnb2xkKSI+2YTZitmE2YM8L3RleHQ+Cjx0ZXh0IHg9IjMwMCIgeT0iNDIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVGFqYXdhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjQwIiBmaWxsPSIjYTg5ODc0Ij7Zhdio2KfYr9ix2Kkg2LTYqNin2KjZitipPC90ZXh0Pgo8L3N2Zz4K" alt="مبادرة ليلك">
+<h1>منصة مبادرة ليلك</h1>
+<p class="mut">خمسة أقسام في مكان واحد، تصفح وشارك</p>
+<div class="grid" id="secs"></div>
+<div class="card c" style="margin-top:18px">
+<a class="btn" href="https://wa.me/201124573377" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="vertical-align:-4px;margin-left:6px"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7a9.1 9.1 0 0 0 3.5 3.1c1.3.6 1.8.6 2.5.5.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>تواصل</a>
+<a class="btn o s" href="https://whatsapp.com/channel/0029VbE1JJF7j6gBvBMhD80P">قناة مواقع المكسيكي الجاحد</a>
+<a class="btn o s" href="https://chat.whatsapp.com/HapLvvYB6HkGl9qwgcFIjG">كورس شعر</a>
+<a class="btn o s" href="https://www.tiktok.com/@user311613537548">تيك توك</a>
+<a class="btn o s" href="https://www.facebook.com/share/p/1CRCPRpVJy/">أحدث إصدارات المبادرة</a>
+<p class="mut">منشئ المنصة: <a style="color:var(--gold)" href="https://wa.me/layali.december.1.5">المكسيكي</a></p>
+<button class="btn o s" id="admBtn">دخول المشرف</button></div></section>
+
+<section class="pg" id="sec"><div class="nav"><button class="btn o s" data-go="home">رجوع للرئيسية</button></div>
+<img id="sc" class="cov" alt=""><h2 id="sn" class="c"></h2><p id="sd" class="mut c"></p>
+<p class="c"><a class="btn s" id="wa" target="_blank" rel="noopener">أرسل إضافة لهذا القسم عبر واتساب</a></p>
+<div id="af" class="card adm" hidden><b>إضافة (مشرف)</b>
+<input id="ft" placeholder="العنوان / الاسم"><input id="fs" placeholder="سطر فرعي (المؤلف، الجهة، المرحلة...)">
+<textarea id="fd" rows="2" placeholder="وصف قصير (اختياري)"></textarea>
+<span id="fl"></span>
+<button class="btn s" id="addBtn">إضافة</button> <span id="st" class="mut"></span></div>
+<input id="q" type="search" placeholder="ابحث في هذا القسم">
+<div id="items"></div></section>
+
+<div class="mod" id="mod" hidden><div class="card">
+<h2 class="c">دخول المشرف</h2>
+<label class="mut" for="mr">اسم الريبو (username/repo)</label><input id="mr" dir="ltr" placeholder="username/repo" autocomplete="off">
+<label class="mut" for="mk">GitHub Token</label><input id="mk" type="password" dir="ltr" placeholder="github_pat_..." autocomplete="off">
+<p class="mut">التوكن لا يُحفظ في المتصفح؛ الصقه في كل مرة تدخل فيها كمشرف.</p>
+<p class="mut" id="mm" role="status"></p>
+<div class="c"><button class="btn" id="mok">تحقق ودخول</button><button class="btn o" id="mno">إلغاء</button></div>
+</div></div>
+<script>
+const WA="201124573377",$=i=>document.getElementById(i);
+try{localStorage.removeItem('gh')}catch(e){}
+let repoPath='';try{repoPath=localStorage.getItem('ghrepo')||''}catch(e){}
+if(!repoPath&&location.hostname.endsWith('.github.io')){const r=location.pathname.split('/')[1];repoPath=location.hostname.split('.')[0]+'/'+(r||location.hostname)}
+const SECS=[
+{id:'summaries',name:'مكتبة الملخصات',cover:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgODAwIDUwMCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzNhMmM0YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxZSIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2U2YzM2ZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I4OTEzZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCIgZmlsbD0idXJsKCNnKSIvPgo8cmVjdCB4PSIzMzAiIHk9IjgwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEyMCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiNkOWIyNWYiIHN0cm9rZS13aWR0aD0iNSIvPjxsaW5lIHgxPSI0MDAiIHkxPSI4MCIgeDI9IjQwMCIgeTI9IjIwMCIgc3Ryb2tlPSIjZDliMjVmIiBzdHJva2Utd2lkdGg9IjQiLz4KPHRleHQgeD0iNDAwIiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBbWlyaSxzZXJpZiIgZm9udC1zaXplPSI2NCIgZmlsbD0idXJsKCNnb2xkKSI+2YXZg9iq2KjYqSDYp9mE2YXZhNiu2LXYp9iqPC90ZXh0Pgo8dGV4dCB4PSI0MDAiIHk9IjM2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlRhamF3YWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZmlsbD0iI2NiYmQ5NyI+2YXYqNin2K/YsdipINmE2YrZhNmDPC90ZXh0Pgo8L3N2Zz4K',desc:'ملخصات ومراجعات PDF لكل مادة ومرحلة',file:1},
+{id:'initiatives',name:'دليل المبادرات',cover:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgODAwIDUwMCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFmM2EzMyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxZSIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2U2YzM2ZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I4OTEzZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCIgZmlsbD0idXJsKCNnKSIvPgo8Y2lyY2xlIGN4PSIzNzAiIGN5PSIxNDAiIHI9IjM0IiBmaWxsPSJub25lIiBzdHJva2U9IiNkOWIyNWYiIHN0cm9rZS13aWR0aD0iNSIvPjxjaXJjbGUgY3g9IjQ0MCIgY3k9IjE0MCIgcj0iMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5YjI1ZiIgc3Ryb2tlLXdpZHRoPSI1IiBvcGFjaXR5PSIuNiIvPgo8dGV4dCB4PSI0MDAiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFtaXJpLHNlcmlmIiBmb250LXNpemU9IjY0IiBmaWxsPSJ1cmwoI2dvbGQpIj7Yr9mE2YrZhCDYp9mE2YXYqNin2K/Ysdin2Ko8L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMzYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVGFqYXdhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmaWxsPSIjY2JiZDk3Ij7Zhdio2KfYr9ix2Kkg2YTZitmE2YM8L3RleHQ+Cjwvc3ZnPgo=',desc:'مبادرات ومتطوعين: مين بيعمل إيه وإزاي تشترك',link:1},
+{id:'talents',name:'مواهبنا',cover:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgODAwIDUwMCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzRhMmMyYyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxZSIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2U2YzM2ZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I4OTEzZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCIgZmlsbD0idXJsKCNnKSIvPgo8cGF0aCBkPSJNNDAwIDgwIGwxOCA0MCA0NCA1IC0zMyAzMCA5IDQzIC0zOCAtMjIgLTM4IDIyIDkgLTQzIC0zMyAtMzAgNDQgLTUgeiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDliMjVmIiBzdHJva2Utd2lkdGg9IjUiLz4KPHRleHQgeD0iNDAwIiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBbWlyaSxzZXJpZiIgZm9udC1zaXplPSI2NCIgZmlsbD0idXJsKCNnb2xkKSI+2YXZiNin2YfYqNmG2Kc8L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMzYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVGFqYXdhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmaWxsPSIjY2JiZDk3Ij7Zhdio2KfYr9ix2Kkg2YTZitmE2YM8L3RleHQ+Cjwvc3ZnPgo=',desc:'شعراء وكتّاب ورسامين ينشروا شغلهم',img:1},
+{id:'courses',name:'كورسات وورش مجانية',cover:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgODAwIDUwMCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzIyMzg0YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxZSIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2U2YzM2ZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I4OTEzZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCIgZmlsbD0idXJsKCNnKSIvPgo8cmVjdCB4PSIzMjAiIHk9IjkwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEwMCIgcng9IjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5YjI1ZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTM4MCAxMjAgbDQwIDIwIC00MCAyMCB6IiBmaWxsPSIjZDliMjVmIi8+Cjx0ZXh0IHg9IjQwMCIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQW1pcmksc2VyaWYiIGZvbnQtc2l6ZT0iNjQiIGZpbGw9InVybCgjZ29sZCkiPtmD2YjYsdiz2KfYqiDZhdis2KfZhtmK2Kk8L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMzYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVGFqYXdhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmaWxsPSIjY2JiZDk3Ij7Zhdio2KfYr9ix2Kkg2YTZitmE2YM8L3RleHQ+Cjwvc3ZnPgo=',desc:'كورسات وورش مجانية في مصر، بتتحدث أول بأول',link:1},
+{id:'swap',name:'تبادل الكتب',cover:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgODAwIDUwMCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzNhMmM0YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxZSIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2U2YzM2ZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I4OTEzZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCIgZmlsbD0idXJsKCNnKSIvPgo8cGF0aCBkPSJNMzUwIDEyMCBoMTAwIE0zNjAgMTUwIGg4MCBNNDUwIDE3MCBhMjUgMjUgMCAxIDEgLTI1IC0yNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDliMjVmIiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNDQwIDE1MCBsMTIgMjAgMTIgLTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNkOWIyNWYiIHN0cm9rZS13aWR0aD0iNSIvPgo8dGV4dCB4PSI0MDAiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFtaXJpLHNlcmlmIiBmb250LXNpemU9IjY0IiBmaWxsPSJ1cmwoI2dvbGQpIj7Yqtio2KfYr9mEINin2YTZg9iq2Kg8L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMzYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVGFqYXdhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmaWxsPSIjY2JiZDk3Ij7Zhdio2KfYr9ix2Kkg2YTZitmE2YM8L3RleHQ+Cjwvc3ZnPgo=',desc:'اعرض كتاباً عندك أو اطلب كتاباً تريده',img:1}];
+let cur=null,items=[],tok='';
+const h=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p))a==='class'?e.className=v:a.startsWith('on')?e[a]=v:e.setAttribute(a,v);k.flat().forEach(x=>e.append(x));return e};
+function go(p){document.querySelectorAll('.pg').forEach(e=>e.classList.toggle('on',e.id===p));scrollTo(0,0)}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+SECS.forEach(s=>$('secs').append(h('div',{class:'card sec',onclick:()=>openSec(s)},h('img',{src:s.cover,alt:s.name,loading:'lazy'}))));
+async function openSec(s){cur=s;$('sc').src=s.cover;$('sn').textContent=s.name;$('sd').textContent=s.desc;$('q').value='';
+ $('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('أريد الإضافة في قسم «'+s.name+'»:\n');
+ $('af').hidden=!tok;buildForm();go('sec');
+ try{items=await(await fetch('data/'+s.id+'.json?'+Date.now())).json()}catch(e){items=[]}ri()}
+function ri(){const q=$('q').value.trim().toLowerCase(),el=$('items');el.replaceChildren();
+ const l=items.filter(x=>!q||((x.t||'')+' '+(x.s||'')+' '+(x.d||'')).toLowerCase().includes(q));
+ if(!l.length){el.append(h('p',{class:'mut c'},items.length?'لا توجد نتائج':'لا يوجد محتوى بعد، كن أول من يشارك عبر واتساب'));return}
+ l.forEach(x=>{const d=h('div',{class:'card it'},h('div',{class:'t'},x.t||''),x.s?h('div',{class:'mut'},x.s):'',x.d?h('div',{},x.d):'',
+  x.img?h('img',{class:'im',src:x.img,alt:'',loading:'lazy'}):'',
+  x.file?h('a',{class:'btn s',href:x.file,target:'_blank',rel:'noopener'},'فتح الملف'):'',
+  x.link?h('a',{class:'btn o s',href:x.link,target:'_blank',rel:'noopener'},'الرابط'):'');
+  if(tok)d.append(h('button',{class:'btn o s',onclick:()=>delItem(x)},'حذف'));el.append(d)})}
+$('q').oninput=ri;
+// ---- GitHub storage (المشرف فقط، التوكن في الذاكرة فقط) ----
+async function gh(path,o={}){const r=await fetch(`https://api.github.com/repos/${repoPath}/contents/${path}`,{...o,headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'}});
+ if(!r.ok&&r.status!==404)throw new Error(r.status==401?'التوكن غير صحيح':'خطأ '+r.status);return r}
+async function put(path,b64){let sha;const g=await gh(path);if(g.ok)sha=(await g.json()).sha;
+ const r=await gh(path,{method:'PUT',body:JSON.stringify({message:'update '+path,content:b64,sha})});if(!r.ok)throw new Error('فشل الحفظ '+r.status)}
+async function del(path){try{const g=await gh(path);if(g.ok)await gh(path,{method:'DELETE',body:JSON.stringify({message:'delete '+path,sha:(await g.json()).sha})})}catch(e){}}
+async function getJson(p){const g=await gh(p);if(!g.ok)return[];return JSON.parse(decodeURIComponent(escape(atob((await g.json()).content.replace(/\n/g,'')))))}
+const putJson=(p,a)=>put(p,btoa(unescape(encodeURIComponent(JSON.stringify(a,null,1)))));
+const b64=f=>new Promise(r=>{const x=new FileReader();x.onload=()=>r(x.result.split(',')[1]);x.readAsDataURL(f)});
+const ext=f=>(f.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'');
+$('admBtn').onclick=()=>{if(tok){tok='';$('af').hidden=true;$('admBtn').textContent='دخول المشرف';ri();return}
+ $('mr').value=repoPath;$('mk').value='';$('mm').textContent='';$('mod').hidden=false;$('mk').focus()};
+$('mno').onclick=()=>$('mod').hidden=true;
+$('mok').onclick=async()=>{
+ const r=$('mr').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/$/,''),k=$('mk').value.trim(),m=$('mm'),b=$('mok');
+ if(!/^[\w.-]+\/[\w.-]+$/.test(r)){m.textContent='اكتب اسم الريبو بالشكل: username/repo';return}
+ if(!k){m.textContent='الصق التوكن';return}
+ b.disabled=true;m.textContent='جاري التحقق...';
+ try{const x=await fetch('https://api.github.com/repos/'+r,{headers:{Authorization:'Bearer '+k,Accept:'application/vnd.github+json'}});
+  if(x.status===401)throw new Error('التوكن غير صحيح أو منتهي');
+  if(x.status===404)throw new Error('الريبو مش موجود، أو التوكن مش مديله صلاحية على الريبو ده');
+  if(!x.ok)throw new Error('خطأ '+x.status);
+  const j=await x.json();
+  if(!j.permissions||!j.permissions.push)throw new Error('التوكن ملوش صلاحية الكتابة. فعّل Contents: Read and write');
+  tok=k;repoPath=r;try{localStorage.setItem('ghrepo',r)}catch(e){}
+  $('mod').hidden=true;$('af').hidden=false;$('admBtn').textContent='خروج المشرف';ri()}
+ catch(e){m.textContent=e.message==='Failed to fetch'?'مفيش اتصال بالإنترنت':e.message}
+ b.disabled=false};
+function buildForm(){const fl=$('fl');fl.replaceChildren();if(!cur)return;
+ if(cur.img){fl.append(h('label',{class:'mut'},'صورة (اختياري)'));const i=h('input',{id:'fi',type:'file',accept:'image/*'});fl.append(i)}
+ if(cur.file){fl.append(h('label',{class:'mut'},'ملف PDF (اختياري)'));const f=h('input',{id:'ff',type:'file',accept:'.pdf'});fl.append(f)}
+ if(cur.link){const l=h('input',{id:'fk',dir:'ltr',placeholder:'https:// رابط (اختياري)'});fl.append(l)}}
+$('addBtn').onclick=async()=>{const t=$('ft').value.trim(),s=$('fs').value.trim(),d=$('fd').value.trim(),st=$('st'),b=$('addBtn');
+ if(!t){st.textContent='اكتب العنوان على الأقل';return}
+ b.disabled=true;st.textContent='جاري الحفظ...';
+ try{const id=Date.now(),it={t,s,d};
+  if(cur.img&&$('fi')&&$('fi').files[0]){const f=$('fi').files[0];it.img='data/files/'+id+'.'+ext(f);await put(it.img,await b64(f))}
+  if(cur.file&&$('ff')&&$('ff').files[0]){const f=$('ff').files[0];if(f.size>25e6)throw new Error('الملف أكبر من 25 ميجا');it.file='data/files/'+id+'.pdf';await put(it.file,await b64(f))}
+  if(cur.link&&$('fk')&&$('fk').value.trim())it.link=$('fk').value.trim();
+  const p='data/'+cur.id+'.json',l=await getJson(p);l.unshift(it);await putJson(p,l);items=l;ri();
+  st.textContent='تم ✓ (يظهر للجميع خلال دقيقة)';['ft','fs','fd'].forEach(i=>$(i).value='');buildForm()}
+ catch(e){st.textContent=e.message}b.disabled=false};
+async function delItem(x){if(!confirm('حذف العنصر؟'))return;try{const p='data/'+cur.id+'.json',l=(await getJson(p)).filter(y=>y!==x&&JSON.stringify(y)!==JSON.stringify(x));await putJson(p,l);
+ if(x.img)await del(x.img);if(x.file)await del(x.file);items=l;ri()}catch(e){alert(e.message)}}
+
+</script>
+</body>
+</html>
